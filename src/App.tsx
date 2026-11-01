@@ -751,7 +751,7 @@ const LocationsSection = ({
       address: '150 W Main Street, Suite 900 • Richardson, TX 75081',
       phone: '281-686-7750',
       hours: 'Mon-Sun: 8:00am–10:00pm',
-      image: "https://res.cloudinary.com/dhylipuur/image/upload/v1793564027/3_copy_2_r1ida0.webp"
+      image: "https://res.cloudinary.com/dhylipuur/image/upload/v1793568319/La_Souq-18_bzrbsp.webp"
     }
   ];
 
