@@ -72,6 +72,7 @@ const LiveHoursCard = ({
   const otherRows = weeklyHours.filter((dayText: string) => 
     dayText !== todayRow
   );
+  const todayHours = todayRow.includes(':') ? todayRow.slice(todayRow.indexOf(':') + 1).trim() : 'Hours unavailable';
 
   return (
     <div className={`p-6 md:p-8 rounded-[2rem] border transition-all duration-500 shadow-xl w-full ${
@@ -86,7 +87,7 @@ const LiveHoursCard = ({
           <h4 className="font-serif font-bold text-lg md:text-xl">Operating Hours</h4>
         </div>
         <span className="self-start sm:self-auto text-[10px] tracking-widest font-bold uppercase text-[#b69b79] bg-[#b69b79]/10 px-3 py-1 rounded-full border border-[#b69b79]/20">
-          Daily 8:00 AM – 10:00 PM
+          Today: {todayHours}
         </span>
       </div>
 
@@ -289,7 +290,7 @@ const Hero = ({ theme }: { theme: typeof THEMES[0] }) => {
           </div>
           <div className="flex items-center gap-2 pt-1 text-[9px] tracking-widest font-bold uppercase text-coffee-dark/70 font-sans">
             <Clock className="w-3 h-3 text-[#b69b79]" />
-            <span>MON – SUN: 8:00 AM – 10:00 PM</span>
+            <span>MON – SUN: 9:00 AM – 10:00 PM</span>
           </div>
         </div>
       </motion.div>
@@ -750,7 +751,7 @@ const LocationsSection = ({
       name: 'Richardson Main',
       address: '150 W Main Street, Suite 900 • Richardson, TX 75081',
       phone: '281-686-7750',
-      hours: 'Mon-Sun: 8:00am–10:00pm',
+      hours: 'Mon-Sun: 9:00am–10:00pm',
       image: "https://res.cloudinary.com/dhylipuur/image/upload/v1793568319/La_Souq-18_bzrbsp.webp"
     }
   ];

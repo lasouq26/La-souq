@@ -6,7 +6,7 @@ type Day = typeof DAYS[number];
 export type HoursRow = { day: Day; open: string; close: string; closed: boolean };
 export type Schedule = { timezone: string; weeklyHours: HoursRow[] };
 
-export const defaultSchedule = (): Schedule => ({ timezone: TIME_ZONE, weeklyHours: DAYS.map((day) => ({ day, open: "08:00", close: "22:00", closed: false })) });
+export const defaultSchedule = (): Schedule => ({ timezone: TIME_ZONE, weeklyHours: DAYS.map((day) => ({ day, open: "09:00", close: "22:00", closed: false })) });
 
 export function validateSchedule(value: unknown): { schedule?: Schedule; error?: string } {
   if (!value || typeof value !== "object" || !Array.isArray((value as Schedule).weeklyHours)) return { error: "A weeklyHours array is required." };
