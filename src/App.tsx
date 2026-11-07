@@ -159,10 +159,11 @@ const LiveHoursCard = ({
   );
 };
 
-const Hero = ({ theme }: { theme: typeof THEMES[0] }) => {
+const Hero = ({ theme, hoursData }: { theme: typeof THEMES[0]; hoursData: StoreHoursData | null }) => {
   const { scrollY } = useScroll();
   const y = useTransform(scrollY, [0, 800], [0, 300]);
   const opacity = useTransform(scrollY, [0, 500], [1, 0.4]);
+  const todayHours = hoursData?.todayHours || 'Hours unavailable';
 
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
@@ -290,7 +291,7 @@ const Hero = ({ theme }: { theme: typeof THEMES[0] }) => {
           </div>
           <div className="flex items-center gap-2 pt-1 text-[9px] tracking-widest font-bold uppercase text-coffee-dark/70 font-sans">
             <Clock className="w-3 h-3 text-[#b69b79]" />
-            <span>MON – SUN: 9:00 AM – 10:00 PM</span>
+            <span>TODAY: {todayHours}</span>
           </div>
         </div>
       </motion.div>
@@ -751,7 +752,6 @@ const LocationsSection = ({
       name: 'Richardson Main',
       address: '150 W Main Street, Suite 900 • Richardson, TX 75081',
       phone: '281-686-7750',
-      hours: 'Mon-Sun: 9:00am–10:00pm',
       image: "https://res.cloudinary.com/dhylipuur/image/upload/v1793568319/La_Souq-18_bzrbsp.webp"
     }
   ];
@@ -1118,8 +1118,8 @@ export default function App() {
   return (
     <div className="min-h-screen selection:bg-gold selection:text-white" id="main-app-container">
       <Navbar theme={theme} onOpenStory={navigateToStory} />
-      {currentPage === 'menu' ? <MenuPage /> : currentPage === 'marketplace' ? <MarketplacePage /> : <>
-      <Hero theme={theme} />
+      {currentPage === 'menu' ? <MenuPage /> : currentPage === 'marketplace' ? <MarketplacePage hoursData={hoursData} /> : <>
+      <Hero theme={theme} hoursData={hoursData} />
       <InspirationSection theme={theme} onOpenStory={navigateToStory} />
       <ExperiencesSection theme={theme} />
       <LocationsSection 

@@ -29,11 +29,12 @@ const collections = [
   },
 ];
 
-export default function MarketplacePage() {
+export default function MarketplacePage({ hoursData }: { hoursData: { todayHours: string } | null }) {
   const reducedMotion = useReducedMotion();
   const [contactOpen, setContactOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const visitButtonRef = useRef<HTMLButtonElement>(null);
+  const todayHours = hoursData?.todayHours || 'Hours unavailable';
 
   useEffect(() => {
     if (!contactOpen) return;
@@ -194,7 +195,7 @@ export default function MarketplacePage() {
                   </a>
                   <div className="flex min-h-28 items-start gap-4 rounded-3xl bg-[#eee3d9] p-5">
                     <Clock className="mt-0.5 shrink-0 text-[#9a7958]" size={20} aria-hidden="true" />
-                    <span><strong className="block text-xs uppercase tracking-[0.18em]">Hours</strong><span className="mt-2 block text-sm leading-6 text-coffee-dark/70">Monday–Sunday<br />9:00am–10:00pm</span></span>
+                    <span><strong className="block text-xs uppercase tracking-[0.18em]">Hours</strong><span className="mt-2 block text-sm leading-6 text-coffee-dark/70">Today<br />{todayHours}</span></span>
                   </div>
                   <a href="tel:+12816867750" className="flex items-center gap-4 rounded-3xl border border-coffee-dark/10 p-5 transition-colors hover:bg-[#eee3d9]">
                     <Phone className="shrink-0 text-[#9a7958]" size={20} aria-hidden="true" /><span><strong className="block text-xs uppercase tracking-[0.18em]">Call</strong><span className="mt-1 block text-sm text-coffee-dark/70">281-686-7750</span></span>
