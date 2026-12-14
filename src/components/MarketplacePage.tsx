@@ -7,19 +7,19 @@ const collections = [
     name: 'Cups',
     eyebrow: 'For the daily ritual',
     description: 'Distinctive cups chosen to make every coffee and tea ritual feel a little more considered.',
-    image: 'https://res.cloudinary.com/dhylipuur/image/upload/v1785964149/cap_cpfy2u.jpg',
+    image: '/images/marketplace-cups.webp',
   },
   {
     name: 'Olive Oil',
     eyebrow: 'From the grove',
     description: 'Beautiful bottles of olive oil selected for their character, quality, and place at the table.',
-    image: 'https://res.cloudinary.com/dhylipuur/image/upload/v1785964205/olive_hlqbax.jpg',
+    image: '/images/marketplace-olive.webp',
   },
   {
     name: 'Honey & Pantry',
     eyebrow: 'From the pantry',
     description: 'Golden honey and small-batch pantry goods with a story, a place, and a maker behind them.',
-    image: 'https://res.cloudinary.com/dhylipuur/image/upload/v1785964204/honey_vfgmz3.jpg',
+    image: '/images/marketplace-honey.webp',
   },
   {
     name: 'Chocolate',

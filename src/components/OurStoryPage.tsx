@@ -22,9 +22,9 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
   const storyImages = [
     "/images/our-story-gallery-1.webp",
     "/images/our-story-gallery-2.webp",
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1793563997/La-Souq_c946076fc6979dc0d3006c3258335f0f_tmxexd.jpg",
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1786712695/lasouq_epmeok.png",
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1785964225/DSC07504_copy_cgchyy.jpg",
+    "/images/our-story-gallery-3.webp",
+    "/images/our-story-gallery-4.webp",
+    "/images/our-story-gallery-5.webp",
     "https://res.cloudinary.com/dhylipuur/image/upload/v1786017029/DSC09092_1_copy_hgifwl.jpg"
   ];
 
@@ -144,7 +144,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
           style={{ y: heroY, opacity: heroOpacity }}
         >
           <img
-            src="https://res.cloudinary.com/dhylipuur/image/upload/v1786012350/Lasouq_back_1_amntue.jpg"
+            src="/images/our-story-background.webp"
             alt="LA SOUQ Background"
             className="w-full h-full object-cover object-center scale-105"
             loading="eager"
@@ -209,7 +209,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
 
                 <div className="w-full aspect-[3/4] sm:aspect-[5/7] rounded-t-[140px] sm:rounded-t-[180px] overflow-hidden bg-[#efe9e0] shadow-sm ring-1 ring-coffee-dark/5 relative z-10">
                   <img
-                    src="https://res.cloudinary.com/dhylipuur/image/upload/v1786049669/DSC08164_copy1_nxyg1y.jpg"
+                    src="/images/our-story-culture.webp"
                     alt="Culture - Archway & Olive Shadows"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -357,7 +357,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
         {/* Background Image with 40% opacity */}
         <div className="absolute inset-0 pointer-events-none opacity-75">
           <img
-            src="https://res.cloudinary.com/dhylipuur/image/upload/v1786013784/DSC02985_copy_zsl2vs.jpg"
+            src="/images/our-story-section-2-background.webp"
             alt="LA SOUQ Sanctuary Background"
             className="w-full h-full object-cover object-center"
             loading="lazy"

@@ -495,9 +495,9 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               speed: "42s",
               images: [
                 "/images/gourmet-toasts-1.webp",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964225/DSC07504_copy_cgchyy.jpg",
+                "/images/gourmet-toasts-3.webp",
                 "/images/gourmet-toasts-2.webp",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964223/DSC07910_copy_sqw0lz.jpg"
+                "/images/gourmet-toasts-4.webp"
               ]
             },
             {
@@ -511,7 +511,7 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
                 "/images/desserts-2.webp",
                 "/images/desserts-3.webp",
                 "/images/desserts-1.webp",
-                "/images/desserts-2.webp"
+                "/images/desserts-4.webp"
               ]
             },
             {
@@ -522,9 +522,9 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               speed: "45s",
               images: [
                 "/images/marketplace-chocolate.webp",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964204/honey_vfgmz3.jpg",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964205/olive_hlqbax.jpg",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964149/cap_cpfy2u.jpg"
+                "/images/marketplace-honey.webp",
+                "/images/marketplace-olive.webp",
+                "/images/marketplace-cups.webp"
               ]
             },
             {
