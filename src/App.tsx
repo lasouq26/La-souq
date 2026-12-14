@@ -8,7 +8,7 @@ import AdminHoursPage from './AdminHoursPage';
 import { TOAST_ORDER_URL } from './data/menu';
 
 // Use the user-provided logo URL
-const LOGO_URL = "https://res.cloudinary.com/dhylipuur/image/upload/v1782591238/lassAsset_2ldpi_a9proq.svg";
+const LOGO_URL = "/images/lasouq-logo.svg";
 
 const THEMES = [
   {
@@ -196,7 +196,7 @@ const Hero = ({ theme, hoursData }: { theme: typeof THEMES[0]; hoursData: StoreH
           style={{ y, opacity }}
         >
           <img
-            src="https://res.cloudinary.com/dhylipuur/image/upload/v1793564027/3_copy_2_r1ida0.webp"
+            src="/images/hero.webp"
             alt="La Souq Cafe Interior"
             className="w-full h-full object-cover scale-110"
             loading="eager"
@@ -222,7 +222,7 @@ const Hero = ({ theme, hoursData }: { theme: typeof THEMES[0]; hoursData: StoreH
           className="mb-8"
         >
           <img 
-            src="https://res.cloudinary.com/dhylipuur/image/upload/v1782591238/lassAsset_2ldpi_a9proq.svg"
+            src={LOGO_URL}
             alt="LA SOUQ" 
             className="h-[109px] md:h-[163px] w-auto object-contain"
             loading="eager"
@@ -494,9 +494,9 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               direction: "down",
               speed: "42s",
               images: [
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567131/ChatGPT_Image_Jun_11_2026_02_29_31_PM_rfpsow.png",
+                "/images/gourmet-toasts-1.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964225/DSC07504_copy_cgchyy.jpg",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567167/ChatGPT_Image_Jun_11_2026_02_29_40_PM_ep1hsl.png",
+                "/images/gourmet-toasts-2.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964223/DSC07910_copy_sqw0lz.jpg"
               ]
             },
@@ -507,11 +507,11 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               direction: "up",
               speed: "35s",
               images: [
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567215/ChatGPT_Image_Jun_11_2026_02_02_07_PM_qhavml.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1784815438/PHOTO-2026-05-21-17-44-49_ohgnsa.jpg",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964153/PISTA-AFFOGATO_xxq5yu.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567215/ChatGPT_Image_Jun_11_2026_02_02_07_PM_qhavml.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1784815438/PHOTO-2026-05-21-17-44-49_ohgnsa.jpg"
+                "/images/desserts-1.webp",
+                "/images/desserts-2.webp",
+                "/images/desserts-3.webp",
+                "/images/desserts-1.webp",
+                "/images/desserts-2.webp"
               ]
             },
             {
@@ -521,7 +521,7 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               direction: "down",
               speed: "45s",
               images: [
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1785964207/chocolate_ukoljk.jpg",
+                "/images/marketplace-chocolate.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964204/honey_vfgmz3.jpg",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964205/olive_hlqbax.jpg",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964149/cap_cpfy2u.jpg"
@@ -535,11 +535,11 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               speed: "32s",
               images: [
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1782493223/afe_euvgao.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567351/ChatGPT_Image_Jun_11_2026_03_28_54_PM_vi8nbh.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567394/ChatGPT_Image_Jun_11_2026_03_33_17_PM_tjpuwe.png",
+                "/images/events-collaborations-1.webp",
+                "/images/events-collaborations-2.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1782493223/afe_euvgao.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567441/ChatGPT_Image_Jun_11_2026_03_30_57_PM_bp1ffc.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567472/ChatGPT_Image_Jun_11_2026_03_35_14_PM_uwehg5.png"
+                "/images/events-collaborations-3.webp",
+                "/images/events-collaborations-4.webp"
                 
               ]
             }
@@ -752,7 +752,7 @@ const LocationsSection = ({
       name: 'Richardson Main',
       address: '150 W Main Street, Suite 900 • Richardson, TX 75081',
       phone: '281-686-7750',
-      image: "https://res.cloudinary.com/dhylipuur/image/upload/v1793568319/La_Souq-18_bzrbsp.webp"
+      image: "/images/location.webp"
     }
   ];
 

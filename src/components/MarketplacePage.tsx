@@ -25,7 +25,7 @@ const collections = [
     name: 'Chocolate',
     eyebrow: 'A little pleasure',
     description: 'Gift-worthy chocolate, thoughtfully selected for generous moments and quiet ones.',
-    image: 'https://res.cloudinary.com/dhylipuur/image/upload/v1785964207/chocolate_ukoljk.jpg',
+    image: '/images/marketplace-chocolate.webp',
   },
 ];
 

@@ -8,7 +8,7 @@ interface OurStoryPageProps {
   theme: any;
 }
 
-const LOGO_URL = "https://res.cloudinary.com/dhylipuur/image/upload/v1782591238/lassAsset_2ldpi_a9proq.svg";
+const LOGO_URL = "/images/lasouq-logo.svg";
 
 export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps) {
   const { scrollY } = useScroll();
@@ -20,8 +20,8 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
   }, []);
 
   const storyImages = [
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1793563996/8_xfnn6n.webp",
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1786016634/DSC02990_copy_fgwpp7.jpg",
+    "/images/our-story-gallery-1.webp",
+    "/images/our-story-gallery-2.webp",
     "https://res.cloudinary.com/dhylipuur/image/upload/v1793563997/La-Souq_c946076fc6979dc0d3006c3258335f0f_tmxexd.jpg",
     "https://res.cloudinary.com/dhylipuur/image/upload/v1786712695/lasouq_epmeok.png",
     "https://res.cloudinary.com/dhylipuur/image/upload/v1785964225/DSC07504_copy_cgchyy.jpg",
@@ -260,7 +260,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
 
                 <div className="w-full aspect-[3/4] sm:aspect-[5/7] rounded-t-[140px] sm:rounded-t-[180px] overflow-hidden bg-[#efe9e0] shadow-sm ring-1 ring-coffee-dark/5 relative z-10">
                   <img
-                    src="https://res.cloudinary.com/dhylipuur/image/upload/v1793563863/ChatGPT_Image_May_6_2026_03_03_04_PM_ewm2jy.png"
+                    src="/images/our-story-craft.webp"
                     alt="Craft - Specialty Latte"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -313,7 +313,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
 
                 <div className="w-full aspect-[3/4] sm:aspect-[5/7] rounded-t-[140px] sm:rounded-t-[180px] overflow-hidden bg-[#efe9e0] shadow-sm ring-1 ring-coffee-dark/5 relative z-10">
                   <img
-                    src="https://res.cloudinary.com/dhylipuur/image/upload/v1782492887/38a6f49e-7d7c-4237-9a09-7ad6a2146830_fn5cy6.png"
+                    src="/images/our-story-community.webp"
                     alt="Community - Gathering in Cafe"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -453,7 +453,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
           <h2 className="text-4xl sm:text-6xl md:text-[72px] font-serif text-[#231f14] tracking-tight inline-flex items-center justify-center flex-wrap gap-x-3 gap-y-2 w-full">
             <span>Experience</span>
             <img 
-              src="https://res.cloudinary.com/dhylipuur/image/upload/v1786020994/la_souq_logo_v9axpa.svg" 
+              src={LOGO_URL}
               alt="LA SOUQ" 
               className="h-9 sm:h-[52px] md:h-[52px] w-auto inline-block object-contain" 
               loading="lazy"
