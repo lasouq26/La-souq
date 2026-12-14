@@ -351,7 +351,7 @@ const InspirationSection = ({ theme, onOpenStory }: { theme: typeof THEMES[0]; o
               preload="metadata"
               onLoadedData={() => setVideo1Loaded(true)}
             >
-              <source src="https://res.cloudinary.com/dhylipuur/video/upload/v1782398379/new_km3qmh.mp4" type="video/mp4" />
+              <source src="/videos/inspiration.mp4" type="video/mp4" />
             </video>
             <div className="absolute inset-0 bg-coffee-dark/5 mix-blend-overlay"></div>
             {!video1Loaded && (
