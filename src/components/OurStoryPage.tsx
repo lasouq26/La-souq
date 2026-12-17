@@ -25,7 +25,7 @@ export default function OurStoryPage({ onBackToHome, theme }: OurStoryPageProps)
     "/images/our-story-gallery-3.webp",
     "/images/our-story-gallery-4.webp",
     "/images/our-story-gallery-5.webp",
-    "https://res.cloudinary.com/dhylipuur/image/upload/v1786017029/DSC09092_1_copy_hgifwl.jpg"
+    "/images/our-story-gallery-6.webp"
   ];
 
   return (

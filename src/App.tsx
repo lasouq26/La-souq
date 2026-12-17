@@ -480,11 +480,11 @@ const ExperiencesSection = ({ theme }: { theme: typeof THEMES[0] }) => {
               direction: "up",
               speed: "35s",
               images: [
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793568100/ChatGPT_Image_May_6_2026_02_59_42_PM_kyadzm.png",
+                "/images/signature-drinks-1.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964985/new_qgu7qu.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793567972/ChatGPT_Image_May_6_2026_03_04_04_PM_zwnvmx.png",
+                "/images/signature-drinks-2.webp",
                 "https://res.cloudinary.com/dhylipuur/image/upload/v1785964744/HALWA_LATTE_bleobz.png",
-                "https://res.cloudinary.com/dhylipuur/image/upload/v1793563863/ChatGPT_Image_May_6_2026_03_03_04_PM_ewm2jy.png"
+                "/images/signature-drinks-3.webp"
               ]
             },
             {
